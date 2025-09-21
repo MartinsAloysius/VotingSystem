@@ -119,7 +119,7 @@ That way, anyone can deploy → add candidates → vote → check results on Sep
 
 🛠️ Tech Stack
 
-Solidity ^0.8.20
+Solidity ^0.8.30
 
 Foundry
 
