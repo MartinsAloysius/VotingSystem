@@ -1,0 +1,5 @@
+[rpc_endpoints]
+sepolia = "https://eth-sepolia.g.alchemy.com/v2/tJ19TeOlzbWyZVY1LT-FN"
+
+[profile.default.env]
+PRIVATE_KEY = "a80b3611742a46d4400312068d098f9bfec6b18a9d41108c142fe6f05f700b81"
