@@ -6,8 +6,8 @@ import "../src/VotingSystem.sol";
 
 contract DeployVotingSystem is Script {
     function run() external {
-        vm.startBroadcast();  
-        new VotingSystem();   // deploys your contract
+        vm.startBroadcast();
+        new VotingSystem(); // deploys your contract
         vm.stopBroadcast();
     }
 }

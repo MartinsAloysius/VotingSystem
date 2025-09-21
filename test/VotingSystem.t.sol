@@ -15,24 +15,24 @@ contract VotingSystemTest is Test {
         voting = new VotingSystem();
     }
 
-function testStartVotingOnlyOwner() public {
-    vm.prank(owner);
-    voting.startVoting();
-    assertEq(voting.votingActive(), true);
-}
+    function testStartVotingOnlyOwner() public {
+        vm.prank(owner);
+        voting.startVoting();
+        assertEq(voting.votingActive(), true);
+    }
 
-function testStartVotingFailsForNonOwner() public {
-    vm.prank(address(0x1234));
-    vm.expectRevert("Not the owner");
-    voting.startVoting();
-}
-function testAddCandidate() public {
-    vm.prank(owner);
-    voting.addCandidate("Alice");
-    (uint id, string memory name, uint voteCount) = voting.candidates(1);
-    assertEq(id, 1);
-    assertEq(name, "Alice");
-    assertEq(voteCount, 0);
-}
+    function testStartVotingFailsForNonOwner() public {
+        vm.prank(address(0x1234));
+        vm.expectRevert("Not the owner");
+        voting.startVoting();
+    }
 
+    function testAddCandidate() public {
+        vm.prank(owner);
+        voting.addCandidate("Alice");
+        (uint256 id, string memory name, uint256 voteCount) = voting.candidates(1);
+        assertEq(id, 1);
+        assertEq(name, "Alice");
+        assertEq(voteCount, 0);
+    }
 }
