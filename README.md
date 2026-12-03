@@ -1,5 +1,3 @@
-✅ Step 1 — Create a README.md
-
 # 🗳️ Voting System Smart Contract
 
 A decentralized voting system built with **Solidity** and deployed using **Foundry** on the **Sepolia Testnet**.  
